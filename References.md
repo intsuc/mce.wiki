@@ -14,6 +14,7 @@
 1. Willsey, M., Nandi, C., Wang, Y.R., Flatt, O., Tatlock, Z., & Panchekha, P. (2021). **egg: Fast and extensible equality saturation**. Proceedings of the ACM on Programming Languages, 5, 1 - 29.
 1. Dunfield, J., & Krishnaswami, N.R. (2021). **Bidirectional Typing**. ACM Computing Surveys (CSUR), 54, 1 - 38.
 1. Cockx, J., Tabareau, N., & Winterhalter, T. (2021). **The taming of the rew: a type theory with computational assumptions**. Proceedings of the ACM on Programming Languages, 5, 1 - 29.
+1. Moon, B., Eades, H.D., & Orchard, D.A. (2021). **Graded Modal Dependent Type Theory**. Programming Languages and Systems, 12648, 462 - 490.
 1. Castagna, G., Laurent, M., Nguyễn, K., & Lutze, M. (2022). **On type-cases, union elimination, and occurrence typing**. Proceedings of the ACM on Programming Languages, 6, 1 - 31.
 1. Xie, N., Pickering, M., Löh, A., Wu, N., Yallop, J., & Wang, M. (2022). **Staging with class: a specification for typed template Haskell**. Proceedings of the ACM on Programming Languages, 6, 1 - 30.
 1. Andrey Breslav. [**Modifiers vs Annotations**](https://blog.jetbrains.com/kotlin/2015/08/modifiers-vs-annotations/).
