@@ -5,6 +5,7 @@
 1. Maranget, L. (2008). **Compiling pattern matching to good decision trees**. ML '08.
 1. Jones, R.E., Hosking, A., & Moss, J.E. (2011). **The Garbage Collection Handbook: The art of automatic memory management**. Chapman and Hall / CRC Applied Algorithms and Data Structures Series.
 1. Yang, Y., & Oliveira, B.C. (2017). **Unifying typing and subtyping**. Proceedings of the ACM on Programming Languages, 1, 1 - 26.
+1. Nuyts, A., Vezzosi, A., & Devriese, D. (2017). **Parametric quantifiers for dependent type theory**. Proceedings of the ACM on Programming Languages, 1, 1 - 29.
 1. Muehlboeck, F., & Tate, R. (2018). **Empowering union and intersection types with integrated subtyping**. Proceedings of the ACM on Programming Languages, 2, 1 - 29.
 1. Winterhalter, T., Sozeau, M., & Tabareau, N. (2019). **Eliminating reflection from type theory**. Proceedings of the 8th ACM SIGPLAN International Conference on Certified Programs and Proofs.
 1. Pédrot, P., & Tabareau, N. (2020). **The fire triangle: how to mix substitution, dependent elimination, and effects**. Proceedings of the ACM on Programming Languages, 4, 1 - 28.
