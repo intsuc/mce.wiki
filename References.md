@@ -12,6 +12,7 @@
 1. Cockx, J., & Abel, A. (2020). **Elaborating dependent (co)pattern matching: No pattern left behind**. Journal of Functional Programming, 30.
 1. Kokke, W., Siek, J.G., & Wadler, P. (2020). **Programming language foundations in Agda**. Sci. Comput. Program., 194, 102440.
 1. Mokhov, A., Mitchell, N., & PEYTON JONES, S. (2020). **Build systems à la carte: Theory and practice**. Journal of Functional Programming, 30.
+1. Downen, P., Ariola, Z.M., Jones, S.L., & Eisenberg, R.A. (2020). **Kinds are calling conventions**. Proceedings of the ACM on Programming Languages, 4, 1 - 29.
 1. Willsey, M., Nandi, C., Wang, Y.R., Flatt, O., Tatlock, Z., & Panchekha, P. (2021). **egg: Fast and extensible equality saturation**. Proceedings of the ACM on Programming Languages, 5, 1 - 29.
 1. Dunfield, J., & Krishnaswami, N.R. (2021). **Bidirectional Typing**. ACM Computing Surveys (CSUR), 54, 1 - 38.
 1. Cockx, J., Tabareau, N., & Winterhalter, T. (2021). **The taming of the rew: a type theory with computational assumptions**. Proceedings of the ACM on Programming Languages, 5, 1 - 29.
