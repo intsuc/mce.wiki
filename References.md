@@ -29,3 +29,4 @@
 1. András Kovács. [**Using Two-Level Type Theory for Staged Compilation**](https://github.com/AndrasKovacs/staged/blob/main/types2021/abstract.pdf).
 1. Jonathan Sterling, Robert Harper. [**A metalanguage for multi-phase modularity**](https://www.cs.cmu.edu/~rwh/papers/multiphase/mlw.pdf).
 1. Daniel Marshall, Michael Vollmer, & Dominic Orchard. [**Linearity and Uniqueness: An Entente Cordiale**](https://starsandspira.ls/docs/esop22-draft.pdf).
+1. [**Language Server Protocol Specification**](https://microsoft.github.io/language-server-protocol/specifications/specification-current/)
