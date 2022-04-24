@@ -26,7 +26,7 @@
 1. András Kovács. [**Fast Elaboration for Dependent Type Theories**](https://eutypes.cs.ru.nl/eutypes_pmwiki/uploads/Meetings/Kovacs_slides.pdf).
 1. Jesper Cockx. [**Abstraction and Computation: a Manifesto**](https://jesper.sikanda.be/files/AIMXXX.html).
 1. Olle Fredriksson. [**Query-based compiler architectures**](https://ollef.github.io/blog/posts/query-based-compilers.html).
-1. András Kovács. [**Using Two-Level Type Theory for Staged Compilation**](https://github.com/AndrasKovacs/staged/blob/main/types2021/abstract.pdf).
+1. András Kovács. [**Using Two-Level Type Theory for Staged Compilation**](https://github.com/AndrasKovacs/staged/blob/main/paper/paper.pdf).
 1. Jonathan Sterling, Robert Harper. [**A metalanguage for multi-phase modularity**](https://www.cs.cmu.edu/~rwh/papers/multiphase/mlw.pdf).
 1. Daniel Marshall, Michael Vollmer, & Dominic Orchard. [**Linearity and Uniqueness: An Entente Cordiale**](https://starsandspira.ls/docs/esop22-draft.pdf).
 1. [**AndrasKovacs/elaboration-zoo**](https://github.com/AndrasKovacs/elaboration-zoo)
