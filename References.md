@@ -21,6 +21,7 @@
 1. Moon, B., Eades, H.D., & Orchard, D.A. (2021). **Graded Modal Dependent Type Theory**. Programming Languages and Systems, 12648, 462 - 490.
 1. Castagna, G., Laurent, M., Nguyễn, K., & Lutze, M. (2022). **On type-cases, union elimination, and occurrence typing**. Proceedings of the ACM on Programming Languages, 6, 1 - 31.
 1. Xie, N., Pickering, M., Löh, A., Wu, N., Yallop, J., & Wang, M. (2022). **Staging with class: a specification for typed template Haskell**. Proceedings of the ACM on Programming Languages, 6, 1 - 30.
+1. Brachthäuser, J.I., Schuster, P., Lee, E., & Boruch-Gruszecki, A. (2022). **Effects, capabilities, and boxes: from scope-based reasoning to type-based reasoning and back**. Proceedings of the ACM on Programming Languages, 6, 1 - 30.
 1. Andrey Breslav. [**Modifiers vs Annotations**](https://blog.jetbrains.com/kotlin/2015/08/modifiers-vs-annotations/).
 1. Anders Hejlsberg. [**Modern Compiler Construction**](https://youtu.be/wSdV1M7n4gQ).
 1. András Kovács. [**Fast Elaboration for Dependent Type Theories**](https://eutypes.cs.ru.nl/eutypes_pmwiki/uploads/Meetings/Kovacs_slides.pdf).
