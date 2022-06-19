@@ -51,7 +51,7 @@
 - Cockx, J., Tabareau, N., & Winterhalter, T. **The taming of the rew: a type theory with computational assumptions**. Proceedings of the ACM on Programming Languages, 5, 1 - 29.
 - Moon, B., Eades, H.D., & Orchard, D.A. **Graded Modal Dependent Type Theory**. Programming Languages and Systems, 12648, 462 - 490.
 
-###
+### 2022
 
 - Castagna, G., Laurent, M., Nguyễn, K., & Lutze, M. **On type-cases, union elimination, and occurrence typing**. Proceedings of the ACM on Programming Languages, 6, 1 - 31.
 - Xie, N., Pickering, M., Löh, A., Wu, N., Yallop, J., & Wang, M. **Staging with class: a specification for typed template Haskell**. Proceedings of the ACM on Programming Languages, 6, 1 - 30.
