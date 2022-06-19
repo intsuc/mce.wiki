@@ -22,6 +22,7 @@
 1. Castagna, G., Laurent, M., Nguyễn, K., & Lutze, M. (2022). **On type-cases, union elimination, and occurrence typing**. Proceedings of the ACM on Programming Languages, 6, 1 - 31.
 1. Xie, N., Pickering, M., Löh, A., Wu, N., Yallop, J., & Wang, M. (2022). **Staging with class: a specification for typed template Haskell**. Proceedings of the ACM on Programming Languages, 6, 1 - 30.
 1. Brachthäuser, J.I., Schuster, P., Lee, E., & Boruch-Gruszecki, A. (2022). **Effects, capabilities, and boxes: from scope-based reasoning to type-based reasoning and back**. Proceedings of the ACM on Programming Languages, 6, 1 - 30.
+1. Marshall, D., Vollmer, M., & Orchard, D.A. (2022). **Linearity and Uniqueness: An Entente Cordiale**. ESOP.
 1. Andrey Breslav. [**Modifiers vs Annotations**](https://blog.jetbrains.com/kotlin/2015/08/modifiers-vs-annotations/).
 1. Anders Hejlsberg. [**Modern Compiler Construction**](https://youtu.be/wSdV1M7n4gQ).
 1. András Kovács. [**Fast Elaboration for Dependent Type Theories**](https://eutypes.cs.ru.nl/eutypes_pmwiki/uploads/Meetings/Kovacs_slides.pdf).
@@ -29,6 +30,5 @@
 1. Olle Fredriksson. [**Query-based compiler architectures**](https://ollef.github.io/blog/posts/query-based-compilers.html).
 1. András Kovács. [**Staged Compilation With Two-Level Type Theory**](https://andraskovacs.github.io/pdfs/2ltt.pdf).
 1. Jonathan Sterling, Robert Harper. [**A metalanguage for multi-phase modularity**](https://www.cs.cmu.edu/~rwh/papers/multiphase/mlw.pdf).
-1. Daniel Marshall, Michael Vollmer, & Dominic Orchard. [**Linearity and Uniqueness: An Entente Cordiale**](https://starsandspira.ls/docs/esop22-draft.pdf).
 1. [**AndrasKovacs/elaboration-zoo**](https://github.com/AndrasKovacs/elaboration-zoo)
 1. [**microsoft/language-server-protocol**](https://github.com/microsoft/language-server-protocol)
